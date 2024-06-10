@@ -108,32 +108,25 @@ the latter two, were they validated/verified and if so how?
 
 
 ## Dataset Maintenance
-\textcolor{blue}{\textbf{Who is supporting/hosting/maintaining the dataset?}
-How does one contact the owner/curator/manager of the
-dataset (e.g. email address, or other contact info)?}
+**Who is supporting/hosting/maintaining the dataset?** How does one contact the owner/curator/manager of the dataset (e.g. email address, or other contact info)?
 
-Daniel Braun, \url{d.braun@utwente.nl}
+> Daniel Braun, [d.braun@utwente.nl](mailto:d.braun@utwente.nl)
 
-\textcolor{blue}{\textbf{Will the dataset be updated?} How often and by whom?
-How will updates/revisions be documented and communicated (e.g., mailing list, GitHub)? Is there an erratum?}
+**Will the dataset be updated?** How often and by whom? How will updates/revisions be documented and communicated (e.g., mailing list, GitHub)? Is there an erratum?}
 
-There are no plans to update the dataset unless important mistakes become clear.
+> There are no plans to update the dataset unless important mistakes become clear.
 
-\textcolor{blue}{\textbf{If the dataset becomes obsolete how will this be communicated?}}
+**If the dataset becomes obsolete how will this be communicated?**
 
-On the GitHub page.
+> On the GitHub page.
 
-\textcolor{blue}{\textbf{Is there a repository to link to any/all papers/systems
-that use this dataset?}}
+**Is there a repository to link to any/all papers/systems that use this dataset?**
 
-Yes.
+> Yes.
 
-\textcolor{blue}{\textbf{If others want to extend/augment/build on this dataset,
-is there a mechanism for them to do so?} If so, is there
-a process for tracking/assessing the quality of those contributions. What is the process for communicating/distributing
-these contributions to users?}
+**If others want to extend/augment/build on this dataset, is there a mechanism for them to do so?** If so, is there a process for tracking/assessing the quality of those contributions. What is the process for communicating/distributing these contributions to users?
 
-We would suggest to create a fork on GitHub.
+> We would suggest to create a fork on GitHub.
 
 
 ## Legal & Ethical Considerations
