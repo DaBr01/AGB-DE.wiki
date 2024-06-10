@@ -42,38 +42,30 @@ programme.
 
 > Each instance consists of the clause text, the title of the clause (if any), the language of the clause, a unique ID, a unique ID identifying the contract the clause is from and three annotations: whether the clause was considered as potentially void by the annotators, a list of topics, and a list of subtopics.
 
-**Is everything included or does the data rely on external
-resources?** (e.g., websites, tweets, datasets) If external
-resources, a) are there guarantees that they will exist, and
-remain constant, over time; b) is there an official archival
-version. Are there licenses, fees or rights associated with
-any of the data?}
+**Is everything included or does the data rely on external resources?** (e.g., websites, tweets, datasets) If external resources, a) are there guarantees that they will exist, and remain constant, over time; b) is there an official archival version. Are there licenses, fees or rights associated with
+any of the data?
 
 > Everything is included in the dataset.
 
-\textcolor{blue}{\textbf{Are there recommended data splits or evaluation measures?} (e.g., training, development, testing; accuracy/AUC)}
+**Are there recommended data splits or evaluation measures?** (e.g., training, development, testing; accuracy/AUC)
 
-Splits for training and test are available together with the corpus. We suggest using metrics that work well on unbalanced data and highly discourage the use of accuracy as metric on this dataset.
+> Splits for training and test are available together with the corpus. We suggest using metrics that work well on unbalanced data and highly discourage the use of accuracy as metric on this dataset.
 
-\textcolor{blue}{\textbf{What experiments were initially run on this dataset?}
-Have a summary of those results and, if available, provide
-the link to a paper with more information here.}
+**What experiments were initially run on this dataset?** Have a summary of those results and, if available, provide the link to a paper with more information here.
 
-The dataset was initially used to train classifiers that are able to detect potentially void clauses in consumer contracts.
+> The dataset was initially used to train classifiers that are able to detect potentially void clauses in consumer contracts.
 
-\subsection{Data Collection Process}
+## Data Collection Process
 
-\textcolor{blue}{\textbf{How was the data collected?} (e.g., hardware apparatus/sensor, manual human curation, software program, software interface/API; how were these constructs/measures/methods validated?)}
+**How was the data collected?** (e.g., hardware apparatus/sensor, manual human curation, software program, software interface/API; how were these constructs/measures/methods validated?)
 
-The data was manually collected by human annotators and copied into a structured Excel format.
+> The data was manually collected by human annotators and copied into a structured Excel format.
 
-\textcolor{blue}{\textbf{Who was involved in the data collection process?} (e.g.,
-students, crowdworkers) How were they compensated? (e.g.,
-how much were crowdworkers paid?)}
+**Who was involved in the data collection process?** (e.g., students, crowdworkers) How were they compensated? (e.g., how much were crowdworkers paid?)
 
-The data was collected by fully-qualified lawyers during their usual work-time. All participants worked for organizations that pay according to the collective labor agreement for public service workers in German states.
+> The data was collected by fully-qualified lawyers during their usual work-time. All participants worked for organizations that pay according to the collective labor agreement for public service workers in German states.
 
-**Over what time-frame was the data collected?** Does the collection time-frame match the creation time-frame?}
+**Over what time-frame was the data collected?** Does the collection time-frame match the creation time-frame?
 
 > The data was collected between 2021 and 2022 and annotated between 2021 and 2023. The creation date of most of the items is unknown.
 
@@ -83,24 +75,17 @@ the latter two, were they validated/verified and if so how?
 
 > The data was directly observable or was manually annotated by the annotators who are experts in the subject of the annotation.
 
-\textcolor{blue}{\textbf{Does the dataset contain all possible instances?} Or is
-it, for instance, a sample (not necessarily random) from a
-larger set of instances?}
+**Does the dataset contain all possible instances?** Or is it, for instance, a sample (not necessarily random) from a larger set of instances?}
 
-No, the dataset does not claim completeness in any sense.
+> No, the dataset does not claim completeness in any sense.
 
-\textcolor{blue}{\textbf{If the dataset is a sample, then what is the population?}
-What was the sampling strategy (e.g., deterministic, probabilistic with specific sampling probabilities)? Is the sample representative of the larger set (e.g., geographic coverage)?
-If not, why not (e.g., to cover a more diverse range of instances)? How does this affect possible uses?}
+**If the dataset is a sample, then what is the population?** What was the sampling strategy (e.g., deterministic, probabilistic with specific sampling probabilities)? Is the sample representative of the larger set (e.g., geographic coverage)? If not, why not (e.g., to cover a more diverse range of instances)? How does this affect possible uses?
 
-We believe that the dataset is somewhat representative for standard form consumer contracts in Germany. It is sampled from different industry (e.g. e-commerce and fitness). 
+> We believe that the dataset is somewhat representative for standard form consumer contracts in Germany. It is sampled from different industry (e.g. e-commerce and fitness). 
 
-\textcolor{blue}{\textbf{Is there information missing from the dataset and why?}
-(this does not include intentionally dropped instances; it
-might include, e.g., redacted text, withheld documents) Is
-this data missing because it was unavailable?}
+**Is there information missing from the dataset and why?** (this does not include intentionally dropped instances; it might include, e.g., redacted text, withheld documents) Is this data missing because it was unavailable?
 
-The data has been anonymised, i.e. company names, phone numbers, addresses, tax ids, and similar information has been removed.
+> The data has been anonymised, i.e. company names, phone numbers, addresses, tax ids, and similar information has been removed.
 
 
 \subsection{Dataset Distribution}
