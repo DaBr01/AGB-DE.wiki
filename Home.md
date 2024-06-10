@@ -90,24 +90,21 @@ the latter two, were they validated/verified and if so how?
 
 ## Dataset Distribution
 
-\textcolor{blue}{\textbf{How is the dataset distributed?} (e.g., website, API, etc.;
-does the data have a DOI; is it archived redundantly?)}
+**How is the dataset distributed?** (e.g., website, API, etc.; does the data have a DOI; is it archived redundantly?)
 
-It is archived on GitHub (\url{https://github.com/DaBr01/AGB-DE}) and for easier access also available in the Hugging Face Hub (\url{https://huggingface.co/datasets/d4br4/agb-de}).
+> It is archived on [GitHub](https://github.com/DaBr01/AGB-DE) and for easier access also available in the [Hugging Face Hub](https://huggingface.co/datasets/d4br4/agb-de).
 
-\textcolor{blue}{\textbf{When will the dataset be released/first distributed?} (Is
-there a canonical paper/reference for this dataset?)}
+**When will the dataset be released/first distributed** (Is there a canonical paper/reference for this dataset?)
 
-June 2024.
+> June 2024.
 
-\textcolor{blue}{\textbf{What license (if any) is it distributed under?} Are there
-any copyrights on the data?}
+**What license (if any) is it distributed under?** Are there any copyrights on the data?
 
-The annotations are licensed under CC-BY-SA 4.0.
+> The annotations are licensed under CC-BY-SA 4.0.
 
-\textcolor{blue}{\textbf{Are there any fees or access/export restrictions?}}
+**Are there any fees or access/export restrictions?**
 
-No.
+> No.
 
 
 ## Dataset Maintenance
